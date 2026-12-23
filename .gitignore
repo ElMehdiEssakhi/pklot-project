@@ -17,3 +17,6 @@ crops/
 
 # Kaggle local token
 .kaggle/
+
+# Local agent instructions
+AGENTS.md
