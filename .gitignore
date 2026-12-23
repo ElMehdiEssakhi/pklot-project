@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data (large, not in git)
+data/
+crops/
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Kaggle local token
+.kaggle/
